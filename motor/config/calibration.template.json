@@ -1,0 +1,66 @@
+{
+  "purpose": "phantom_demonstration",
+  "camera_mount": "fixed_to_fixture",
+  "calibration": {
+    "measured": false,
+    "record": null
+  },
+  "lateral": {
+    "steps_per_mm": null,
+    "direction_sign": null,
+    "travel_mm": [
+      null,
+      null
+    ]
+  },
+  "needle": {
+    "steps_per_mm": null,
+    "direction_sign": null,
+    "travel_mm": [
+      0,
+      null
+    ]
+  },
+  "servo": {
+    "min_raw": null,
+    "max_raw": null,
+    "target_raw": null,
+    "max_step_raw": 16,
+    "duration_ms": 1000,
+    "tolerance_raw": null
+  },
+  "vision": {
+    "reference_uv_at_lateral_zero": [
+      null,
+      null
+    ],
+    "lateral_projection_px_per_mm": [
+      null,
+      null
+    ],
+    "calibrated_servo_raw": null,
+    "frame_size": [
+      640,
+      480
+    ],
+    "max_age_s": 1.5,
+    "min_tracking_score": 0.75,
+    "stable_frames": 3,
+    "align_tolerance_px": 2.0,
+    "orthogonal_tolerance_px": 2.0,
+    "target_shift_limit_px": 3.0,
+    "settle_s": 0.2
+  },
+  "distance": {
+    "min_mm": null,
+    "max_mm": null,
+    "max_age_s": 1.0,
+    "max_drift_mm": null
+  },
+  "motion": {
+    "hz": 25.0,
+    "chunk_pulses": 5,
+    "alignment_timeout_s": 60.0,
+    "phantom_stroke_mm": null
+  }
+}

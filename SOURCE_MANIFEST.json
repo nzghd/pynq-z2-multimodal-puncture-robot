@@ -1,0 +1,232 @@
+[
+  {
+    "file": "motor/config/calibration.template.json",
+    "sha256": "c15ede990f52aab157cf71dc351ac930a76acc7b02e9a4f3d2d5192a01a4bce8",
+    "source_sha256": "c15ede990f52aab157cf71dc351ac930a76acc7b02e9a4f3d2d5192a01a4bce8"
+  },
+  {
+    "file": "motor/incoming/motor_panel_20261101/source_reference/motor_panel_core.py",
+    "sha256": "fdff1902564afdad04348eacbfd6261566014e92a8f8dd1d08d037bb63d27c55",
+    "source_sha256": "fdff1902564afdad04348eacbfd6261566014e92a8f8dd1d08d037bb63d27c55"
+  },
+  {
+    "file": "motor/pynq_robot/control.py",
+    "sha256": "727819e70fbf4a7739b69e1c63ac4969bfc0eb0d6ccd90e930bffe384b5e2470",
+    "source_sha256": "727819e70fbf4a7739b69e1c63ac4969bfc0eb0d6ccd90e930bffe384b5e2470"
+  },
+  {
+    "file": "motor/pynq_robot/hardware.py",
+    "sha256": "4338e5237cf420cdd3e0f8d387326665e5b15e85f84d1994feb84888c6686dfe",
+    "source_sha256": "4338e5237cf420cdd3e0f8d387326665e5b15e85f84d1994feb84888c6686dfe"
+  },
+  {
+    "file": "motor/pynq_robot/integrated_motion.py",
+    "sha256": "2fea29ac35a1485d7d84c0acef3bd40402b0522b62c65248eb341b561a3d6cec",
+    "source_sha256": "2fea29ac35a1485d7d84c0acef3bd40402b0522b62c65248eb341b561a3d6cec"
+  },
+  {
+    "file": "motor/pynq_robot/manual.py",
+    "sha256": "f4b5d0f14b79aea1515f867af6d48a099c51c3cc4c740da36af0b3262d2adc8b",
+    "source_sha256": "f4b5d0f14b79aea1515f867af6d48a099c51c3cc4c740da36af0b3262d2adc8b"
+  },
+  {
+    "file": "motor/pynq_robot/motor_support.py",
+    "sha256": "8b9b0fe260d5564461107f82648c3753bd59326b187a47b1041854da90942e34",
+    "source_sha256": "8b9b0fe260d5564461107f82648c3753bd59326b187a47b1041854da90942e34"
+  },
+  {
+    "file": "motor/pynq_robot/overlay.py",
+    "sha256": "917d6b1a484c473230d46b2cb154cf956da6b08bdd1552dff87981aeeb3cae41",
+    "source_sha256": "917d6b1a484c473230d46b2cb154cf956da6b08bdd1552dff87981aeeb3cae41"
+  },
+  {
+    "file": "motor/pynq_robot/panel_v15/core.py",
+    "sha256": "fdff1902564afdad04348eacbfd6261566014e92a8f8dd1d08d037bb63d27c55",
+    "source_sha256": "fdff1902564afdad04348eacbfd6261566014e92a8f8dd1d08d037bb63d27c55"
+  },
+  {
+    "file": "motor/pynq_robot/panel_v15/servo.py",
+    "sha256": "f9d0518dffedc10dbe1280dfe604c3823139fa24639cedcf82f5e018d0dbd23e",
+    "source_sha256": "f9d0518dffedc10dbe1280dfe604c3823139fa24639cedcf82f5e018d0dbd23e"
+  },
+  {
+    "file": "motor/pynq_robot/panel_v15/view.py",
+    "sha256": "3da938a517403879250f95aac8bd3e739f610e0815902d6dba5a20f3c8639515",
+    "source_sha256": "3da938a517403879250f95aac8bd3e739f610e0815902d6dba5a20f3c8639515"
+  },
+  {
+    "file": "motor/pynq_robot/panel_v15/__init__.py",
+    "sha256": "156a483105716f292c0d54fa86c27f76ed3e4317a8ceab9aebdb12b7a746f35c",
+    "source_sha256": "156a483105716f292c0d54fa86c27f76ed3e4317a8ceab9aebdb12b7a746f35c"
+  },
+  {
+    "file": "motor/pynq_robot/runtime.py",
+    "sha256": "416422b4cdda25846ce2081eee5166c0218e4b4ec11d348453326e3b00893668",
+    "source_sha256": "416422b4cdda25846ce2081eee5166c0218e4b4ec11d348453326e3b00893668"
+  },
+  {
+    "file": "motor/pynq_robot/sequence_panel.py",
+    "sha256": "04424e2260525c465b7a800b803b7828eba11bb06dc6cd012eefb523f3722a98",
+    "source_sha256": "04424e2260525c465b7a800b803b7828eba11bb06dc6cd012eefb523f3722a98"
+  },
+  {
+    "file": "motor/pynq_robot/sequencing.py",
+    "sha256": "b4f8b7536c75b3ef5d049906cf95266c745763293c51c838006ed71b9a6479f5",
+    "source_sha256": "b4f8b7536c75b3ef5d049906cf95266c745763293c51c838006ed71b9a6479f5"
+  },
+  {
+    "file": "motor/pynq_robot/simulation.py",
+    "sha256": "7c317089b383a519012446228c5b8bbd42f326ec9307755c448e080c8a742016",
+    "source_sha256": "7c317089b383a519012446228c5b8bbd42f326ec9307755c448e080c8a742016"
+  },
+  {
+    "file": "motor/pynq_robot/__init__.py",
+    "sha256": "cfb33cb90e7d27f8273b679c48eccdeb93a2f76b444c69f924e02b3286f232c8",
+    "source_sha256": "cfb33cb90e7d27f8273b679c48eccdeb93a2f76b444c69f924e02b3286f232c8"
+  },
+  {
+    "file": "motor/README.md",
+    "sha256": "0397e862de8c1e31fa2ca04ea113fc187e744fe8d313a05cf93e2fc67eb02c6c",
+    "source_sha256": "0397e862de8c1e31fa2ca04ea113fc187e744fe8d313a05cf93e2fc67eb02c6c"
+  },
+  {
+    "file": "motor/tests/test_checked_uart.py",
+    "sha256": "3e4585e8beaeef09a73c91ce717b58cb4b52980439e8163ec773e7f1616755b1",
+    "source_sha256": "3e4585e8beaeef09a73c91ce717b58cb4b52980439e8163ec773e7f1616755b1"
+  },
+  {
+    "file": "motor/tests/test_manual.py",
+    "sha256": "7108ece5985f377891cf8133c0c9b33ddf08cf1bb8e084b55e4f546c36a3d9ab",
+    "source_sha256": "7108ece5985f377891cf8133c0c9b33ddf08cf1bb8e084b55e4f546c36a3d9ab"
+  },
+  {
+    "file": "motor/tests/test_overlay_polling.py",
+    "sha256": "8127ef47423af4c40bb5232fdca00fb9ae6bcb6c4aaa4dd436d0913b1b85d20b",
+    "source_sha256": "8127ef47423af4c40bb5232fdca00fb9ae6bcb6c4aaa4dd436d0913b1b85d20b"
+  },
+  {
+    "file": "motor/tests/test_sequencing.py",
+    "sha256": "ba94e635019b8ab30e2bad91f36e5812dd05f49bd1ff2af5a25a58813c426312",
+    "source_sha256": "ba94e635019b8ab30e2bad91f36e5812dd05f49bd1ff2af5a25a58813c426312"
+  },
+  {
+    "file": "motor/vendor/pynq_vision.py",
+    "sha256": "ea3594796766ce51b206efd035cb66db52349bb2aec9a01087a863476f0718c2",
+    "source_sha256": "ea3594796766ce51b206efd035cb66db52349bb2aec9a01087a863476f0718c2"
+  },
+  {
+    "file": "motor/vendor/fast_v3_core.py",
+    "sha256": "a85ef80773e00c830371bbb79310611809ae5e4706fe6ac15866298180052ada",
+    "source_sha256": "a85ef80773e00c830371bbb79310611809ae5e4706fe6ac15866298180052ada"
+  },
+  {
+    "file": "vision/pynq_vision.py",
+    "sha256": "727343be52049c33db2947e6c916d49e71b5b98249c69fa70c9470ddc8cdea8c",
+    "source_sha256": "727343be52049c33db2947e6c916d49e71b5b98249c69fa70c9470ddc8cdea8c"
+  },
+  {
+    "file": "vision/fast_v3_core.py",
+    "sha256": "a85ef80773e00c830371bbb79310611809ae5e4706fe6ac15866298180052ada",
+    "source_sha256": "a85ef80773e00c830371bbb79310611809ae5e4706fe6ac15866298180052ada"
+  },
+  {
+    "file": "vision/benchmark_vision.py",
+    "sha256": "6b98976bb1f0aa1005c39ea7dd02433de35e83c7f82b3b95b33d9b6d60e7d5d0",
+    "source_sha256": "6b98976bb1f0aa1005c39ea7dd02433de35e83c7f82b3b95b33d9b6d60e7d5d0"
+  },
+  {
+    "file": "vision/build_waveshare_backend.py",
+    "sha256": "3f6e308ae1fd2c437a14d7441df9310eb4557a3c600654f4dcfb0f3232d05368",
+    "source_sha256": "3f6e308ae1fd2c437a14d7441df9310eb4557a3c600654f4dcfb0f3232d05368"
+  },
+  {
+    "file": "vision/PYNQ_Fast_v3_HDMI.ipynb",
+    "sha256": "e1752cb5d9903bb0c009b8013360888784dccfc6f0c0a87ac07b2940fbeb0e57",
+    "source_sha256": "36ab07bb8cc9c29d646f8237527f1e8a4b78a2ed29d9665d7d0f6f6d893d12ff"
+  },
+  {
+    "file": "vision/start_vision.sh",
+    "sha256": "9cc13778b2b74d67a5b6fe8ba9b5877b447a151437356a332d448d8dfe254067",
+    "source_sha256": "9cc13778b2b74d67a5b6fe8ba9b5877b447a151437356a332d448d8dfe254067"
+  },
+  {
+    "file": "vision/README_Fast_v3_分割显示.txt",
+    "sha256": "81a2b92a78d5d03a61e9099b412f2a28e32e2382e8e13c09e3a502b9a501d58f",
+    "source_sha256": "81a2b92a78d5d03a61e9099b412f2a28e32e2382e8e13c09e3a502b9a501d58f"
+  },
+  {
+    "file": "vision/PYNQ显示使用说明_给队友_20261030.md",
+    "sha256": "9f50183cdb0bc35f6bd3dbcc1cc2f681a4b6c94bc29500fb477ea2550128c0c3",
+    "source_sha256": "9f50183cdb0bc35f6bd3dbcc1cc2f681a4b6c94bc29500fb477ea2550128c0c3"
+  },
+  {
+    "file": "motor/firmware/robot_base.bit",
+    "sha256": "bd30108d63568aa632a27d659859156b507c22df5ac09138a2db439bab22f855",
+    "source_sha256": "bd30108d63568aa632a27d659859156b507c22df5ac09138a2db439bab22f855"
+  },
+  {
+    "file": "motor/firmware/robot_base.hwh",
+    "sha256": "ad24f0659c97a795e103bfe347e715fae63fbbe1a9849a377012e9ef20f47303",
+    "source_sha256": "ad24f0659c97a795e103bfe347e715fae63fbbe1a9849a377012e9ef20f47303"
+  },
+  {
+    "file": "hardware/Build.ps1",
+    "sha256": "a4baa508dc78f5f4592f139011730522b12dc5f8c763abe0ee109f2133065a89",
+    "source_sha256": "a4baa508dc78f5f4592f139011730522b12dc5f8c763abe0ee109f2133065a89"
+  },
+  {
+    "file": "hardware/build_all_hls.tcl",
+    "sha256": "abc3005bf0e1395fac9dae9b77c260a448d614531672e57f143c20d9d2acb090",
+    "source_sha256": "abc3005bf0e1395fac9dae9b77c260a448d614531672e57f143c20d9d2acb090"
+  },
+  {
+    "file": "hardware/BUILD_README.txt",
+    "sha256": "5702a3e76a99645484fc9b7ec2ab18e334fed796d6451a3a7b259d230dc278bf",
+    "source_sha256": "5702a3e76a99645484fc9b7ec2ab18e334fed796d6451a3a7b259d230dc278bf"
+  },
+  {
+    "file": "hardware/build_robot.tcl",
+    "sha256": "449293d3e7e64d1ec6c0d8d7c2daa544785e1f3d3aba7b08492e323918a5fab9",
+    "source_sha256": "449293d3e7e64d1ec6c0d8d7c2daa544785e1f3d3aba7b08492e323918a5fab9"
+  },
+  {
+    "file": "hardware/fix_video_timing.tcl",
+    "sha256": "73f0663d300a0e0b3045001355fcbea32554b2ff5fccc7e62e19a4bb705621ed",
+    "source_sha256": "73f0663d300a0e0b3045001355fcbea32554b2ff5fccc7e62e19a4bb705621ed"
+  },
+  {
+    "file": "hardware/implement_global.tcl",
+    "sha256": "c4805fa9dd03c969432cbf624a57cffff940d19665f760a28ca01da8c5fedee1",
+    "source_sha256": "c4805fa9dd03c969432cbf624a57cffff940d19665f760a28ca01da8c5fedee1"
+  },
+  {
+    "file": "hardware/PYNQ_LICENSE.txt",
+    "sha256": "6d822a20e645291ace79180f0ae94f604b9d5fb81165e302b2c7b8cd7bf83fc3",
+    "source_sha256": "6d822a20e645291ace79180f0ae94f604b9d5fb81165e302b2c7b8cd7bf83fc3"
+  },
+  {
+    "file": "hardware/review_routed.tcl",
+    "sha256": "a2988b9756ac778a3fb0df1bce3814d6a410b4bccf7a7fb6b6ca8db88583abcd",
+    "source_sha256": "a2988b9756ac778a3fb0df1bce3814d6a410b4bccf7a7fb6b6ca8db88583abcd"
+  },
+  {
+    "file": "hardware/robot_inputs.xdc",
+    "sha256": "38705777a29bf070653542e896bb255c17a8104c20534b06748ef779346d6acb",
+    "source_sha256": "38705777a29bf070653542e896bb255c17a8104c20534b06748ef779346d6acb"
+  },
+  {
+    "file": "hardware/robot_io.v",
+    "sha256": "bf015f91484ea34b5314aa42364158c86d435d1af196d5a125941d742ccdea91",
+    "source_sha256": "bf015f91484ea34b5314aa42364158c86d435d1af196d5a125941d742ccdea91"
+  },
+  {
+    "file": "hardware/simulate_io.tcl",
+    "sha256": "58ae86c8c2578c0927d9e401aac3ef078fdc37ecb684de81ffea4818b08a2e5b",
+    "source_sha256": "58ae86c8c2578c0927d9e401aac3ef078fdc37ecb684de81ffea4818b08a2e5b"
+  },
+  {
+    "file": "hardware/tb_robot_io.v",
+    "sha256": "05bf611ba773015c0f5bbb24363c883d0c70568ec2f64d403587f347176f7dfd",
+    "source_sha256": "05bf611ba773015c0f5bbb24363c883d0c70568ec2f64d403587f347176f7dfd"
+  }
+]
