@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "kind": "measured",
+  "verified": false,
+  "evidence": null,
+  "spans_mm": [
+    null,
+    null
+  ],
+  "usb": {
+    "size": [
+      1280,
+      720
+    ],
+    "K": null,
+    "distortion": null
+  },
+  "csi": {
+    "size": [
+      1280,
+      720
+    ],
+    "K": null,
+    "distortion": null
+  },
+  "guide_usb_mm": null
+}

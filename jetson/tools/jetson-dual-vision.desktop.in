@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=双相机离线演示
+Name[zh_CN]=双相机离线演示
+Comment=随动 USB 看模拟管路，固定 CSI 看外露针尖。使用静态合成画面。
+Exec=sh "@JETSON_DIR@/run_demo.sh"
+Path=@JETSON_DIR@
+Icon=camera-photo
+Terminal=false
+StartupNotify=false
+Categories=Science;

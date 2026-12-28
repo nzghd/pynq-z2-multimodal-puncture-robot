@@ -228,5 +228,130 @@
     "file": "hardware/tb_robot_io.v",
     "sha256": "05bf611ba773015c0f5bbb24363c883d0c70568ec2f64d403587f347176f7dfd",
     "source_sha256": "05bf611ba773015c0f5bbb24363c883d0c70568ec2f64d403587f347176f7dfd"
+  },
+  {
+    "file": "jetson/.gitignore",
+    "sha256": "644ad0ffc4f2f389b0f85d8eb3304fc070478dc7d488419427ad467e6be770bb",
+    "source_sha256": "644ad0ffc4f2f389b0f85d8eb3304fc070478dc7d488419427ad467e6be770bb"
+  },
+  {
+    "file": "jetson/Jetson_双相机_单文件.ipynb",
+    "sha256": "d2297ba94fc73c95d2aa566c95717e9a423e7c8e1d35fe74d35c301917777b61",
+    "source_sha256": "d2297ba94fc73c95d2aa566c95717e9a423e7c8e1d35fe74d35c301917777b61"
+  },
+  {
+    "file": "jetson/README.md",
+    "sha256": "ebde9f421d4bec3503c4b659b2be0cc6f1e1c10731ea453eb6375b97ca11e715",
+    "source_sha256": "ebde9f421d4bec3503c4b659b2be0cc6f1e1c10731ea453eb6375b97ca11e715"
+  },
+  {
+    "file": "jetson/docs/overlay.png",
+    "sha256": "09ce7d676c9df7e753be1778265b80e886b71a9c5514a76aed446793113c96f8",
+    "source_sha256": "09ce7d676c9df7e753be1778265b80e886b71a9c5514a76aed446793113c96f8"
+  },
+  {
+    "file": "jetson/main.py",
+    "sha256": "1b0e21508590769ff150ecce0f4987bc5dd56956555e6157de5f58c2361b126d",
+    "source_sha256": "1b0e21508590769ff150ecce0f4987bc5dd56956555e6157de5f58c2361b126d"
+  },
+  {
+    "file": "jetson/optics/__init__.py",
+    "sha256": "f6c5db6c627f7e46e9acbfbf75257e6fc614dc3e2379f3b4a6b12c42e7edc2ec",
+    "source_sha256": "f6c5db6c627f7e46e9acbfbf75257e6fc614dc3e2379f3b4a6b12c42e7edc2ec"
+  },
+  {
+    "file": "jetson/optics/board.py",
+    "sha256": "305313a632107a0e09e5b7ce8ae7cd5dfea04fea6173d2f91d485424d5a9e52d",
+    "source_sha256": "305313a632107a0e09e5b7ce8ae7cd5dfea04fea6173d2f91d485424d5a9e52d"
+  },
+  {
+    "file": "jetson/optics/capture.py",
+    "sha256": "2e784133e9ce64486128d4efef9df5ca7eb2cd89150c80423ac4d0fabac217b9",
+    "source_sha256": "2e784133e9ce64486128d4efef9df5ca7eb2cd89150c80423ac4d0fabac217b9"
+  },
+  {
+    "file": "jetson/optics/demo.py",
+    "sha256": "42b7eff5401de30a2d26b9b4c5755bdd60fd5323abbefc3e73eecd137851c1cd",
+    "source_sha256": "42b7eff5401de30a2d26b9b4c5755bdd60fd5323abbefc3e73eecd137851c1cd"
+  },
+  {
+    "file": "jetson/optics/display.py",
+    "sha256": "7fe435e4201dd3ead18d794d0ff4eb0fb72c4d33c644ecf6ea044c2e215f0bbd",
+    "source_sha256": "7fe435e4201dd3ead18d794d0ff4eb0fb72c4d33c644ecf6ea044c2e215f0bbd"
+  },
+  {
+    "file": "jetson/optics/fast_v3_core.py",
+    "sha256": "a85ef80773e00c830371bbb79310611809ae5e4706fe6ac15866298180052ada",
+    "source_sha256": "a85ef80773e00c830371bbb79310611809ae5e4706fe6ac15866298180052ada"
+  },
+  {
+    "file": "jetson/optics/geometry.py",
+    "sha256": "4ec3430d0997ddbad2ba75638b835d0d600daa2f432e004246927d668247b343",
+    "source_sha256": "4ec3430d0997ddbad2ba75638b835d0d600daa2f432e004246927d668247b343"
+  },
+  {
+    "file": "jetson/optics/needle.py",
+    "sha256": "f201a18516900d296ca851363abf7b8d11453b35fd8b91a12e5677fd5352648e",
+    "source_sha256": "f201a18516900d296ca851363abf7b8d11453b35fd8b91a12e5677fd5352648e"
+  },
+  {
+    "file": "jetson/run_demo.sh",
+    "sha256": "bd43b0ebd5b7da4b35672778f7961a1c7821471066193014699ab141492d1760",
+    "source_sha256": "2d8c9f513665a4cb74a6fb42260dd66ef6b1118513e27ea753f497b57b11733b"
+  },
+  {
+    "file": "jetson/selftest.py",
+    "sha256": "71895095386ae921e689f0e8f3834677b266d52d28f689feac7573b6ffdf590f",
+    "source_sha256": "71895095386ae921e689f0e8f3834677b266d52d28f689feac7573b6ffdf590f"
+  },
+  {
+    "file": "jetson/tools/build_labels.py",
+    "sha256": "b59bbe196ea48043abdcc36a5f6de93dc343ccd3c81b1872c26ff0fcec903c20",
+    "source_sha256": "b59bbe196ea48043abdcc36a5f6de93dc343ccd3c81b1872c26ff0fcec903c20"
+  },
+  {
+    "file": "jetson/tools/build_notebook.py",
+    "sha256": "bc95ebe7d92416a41921ddc4684375cad05f33e37a491448802b723816e0c996",
+    "source_sha256": "bc95ebe7d92416a41921ddc4684375cad05f33e37a491448802b723816e0c996"
+  },
+  {
+    "file": "jetson/tools/jetson-dual-vision.desktop.in",
+    "sha256": "6f8b99121a686c6026a2642fcd8d3e286e00af508eaa7c38b060186c4bcf0ea5",
+    "source_sha256": "3f82ff6aba43f4bab6a108038b67342a28a42dea070a4b2ba2c425e74e3506f8"
+  },
+  {
+    "file": "jetson/tools/test_virtual_screen.py",
+    "sha256": "f6c5fb9c5e84fd54b21723fd7a540d2e73f5c1fcc8dd56332c5a200b6da7e246",
+    "source_sha256": "c84b2747620cd69e21d099bd12022ec7538b7634e4a0f84a89998742faeb018d"
+  },
+  {
+    "file": "jetson/tools/verify_board.py",
+    "sha256": "80c70051917eebc5fded8b09d87304876651c596a0f4c5ff2c1d3e6fa7eca683",
+    "source_sha256": "5da84efb98ca41e7ce5cb2228706aa103fa9496e2f712e869dde8ecca28c06a6"
+  },
+  {
+    "file": "jetson/ui/labels.json",
+    "sha256": "41006a6db1b5589f0bc2d73a56cd5f319b81f1d68e579f222c70b4bb422313c2",
+    "source_sha256": "41006a6db1b5589f0bc2d73a56cd5f319b81f1d68e579f222c70b4bb422313c2"
+  },
+  {
+    "file": "jetson/ui/labels.png",
+    "sha256": "823e51a0308c0c43441e6d92bbc6447c81e9b794da543a19eeec32762827a205",
+    "source_sha256": "823e51a0308c0c43441e6d92bbc6447c81e9b794da543a19eeec32762827a205"
+  },
+  {
+    "file": "jetson/ui/view.html",
+    "sha256": "3fa689a40561f01753dc2f653bcb3b338be023d8c9a5cc5df85b4a0b8a1a290f",
+    "source_sha256": "3fa689a40561f01753dc2f653bcb3b338be023d8c9a5cc5df85b4a0b8a1a290f"
+  },
+  {
+    "file": "jetson/标定板_148x105mm.svg",
+    "sha256": "c9efba2d149b552a8e9e585111cfb5982855ba6bacd0251e5d31ecb353221d1a",
+    "source_sha256": "c9efba2d149b552a8e9e585111cfb5982855ba6bacd0251e5d31ecb353221d1a"
+  },
+  {
+    "file": "jetson/标定模板.json",
+    "sha256": "15b811ef351dd0e10c5e92fe8a7f7dbe62265594f49dff1a7aac7d8245f182ef",
+    "source_sha256": "15b811ef351dd0e10c5e92fe8a7f7dbe62265594f49dff1a7aac7d8245f182ef"
   }
 ]

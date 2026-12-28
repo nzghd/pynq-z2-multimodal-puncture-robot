@@ -1,0 +1,7 @@
+# Local reports, generated previews and measured camera profiles
+/evidence/
+/01_双相机本地预览.html
+/本地验证.json
+/calibration/
+/*.local.json
+/tools/*.desktop
